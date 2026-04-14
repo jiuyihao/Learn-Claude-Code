@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bun src/index.ts)",
+      "Bash(bun add:*)",
+      "Bash(bun -e ':*)"
+    ]
+  }
+}
